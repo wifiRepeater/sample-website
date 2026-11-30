@@ -245,30 +245,6 @@ canvas{display:block;width:100%;height:220px}
   .panel,.kpi{box-shadow:none;break-inside:avoid;border-color:#ccc}
   .view{animation:none}
 }
-
-/* ===== Trial ===== */
-.trialpill{position:fixed;right:18px;bottom:18px;z-index:45;display:flex;align-items:center;gap:10px;padding:10px 14px 10px 12px;border-radius:16px;color:#3A2600;font-weight:800;font-size:14px;
-  background:linear-gradient(180deg,#FFE07A,#F5B82E);box-shadow:0 5px 0 #B67C08,0 16px 30px -12px rgba(0,0,0,.45);cursor:pointer;border:0}
-.trialpill small{display:block;font-weight:600;font-size:11.5px;color:#6B4A00;line-height:1}
-.trialpill .tm{font:800 20px/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:.5px}
-.trialpill.warn{background:linear-gradient(180deg,#FF8A8A,#E53935);color:#fff;box-shadow:0 5px 0 #9B1C1C,0 16px 30px -12px rgba(0,0,0,.45);animation:pulse 1s infinite}
-.trialpill.warn small{color:#FFE1E1}
-@keyframes pulse{50%{transform:scale(1.05)}}
-.ribbon{background:linear-gradient(90deg,#F5B82E,#FFD966);color:#3A2600;font-weight:700;font-size:12.5px;text-align:center;padding:6px 10px;border-radius:10px;margin:0 6px 6px}
-.lock{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:18px;perspective:1200px;
-  background:radial-gradient(60% 60% at 50% 30%,rgba(255,214,102,.35),transparent 60%),linear-gradient(135deg,rgba(6,16,58,.96),rgba(20,55,170,.96));backdrop-filter:blur(10px)}
-.lockc{width:min(520px,100%);text-align:center;padding:34px 28px 28px;border-radius:28px;background:var(--surface);color:var(--ink);box-shadow:0 40px 90px -30px rgba(0,0,0,.8);animation:swing .6s cubic-bezier(.2,.9,.3,1.15)}
-.lockc .lk{width:86px;height:86px;margin:0 auto 16px;border-radius:24px;display:grid;place-items:center;background:linear-gradient(160deg,#FFE07A,#F5B82E);box-shadow:0 7px 0 #B67C08,0 20px 30px -12px rgba(245,184,46,.9);transform:rotateX(14deg)}
-.lockc h2{font:800 28px/1.1 var(--display);letter-spacing:-.4px}
-.lockc p{color:var(--muted);margin:10px auto 0;max-width:40ch}
-.lockc ul{list-style:none;padding:0;margin:18px 0;display:grid;gap:8px;text-align:left}
-.lockc li{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--surface2);font-weight:600;font-size:14px}
-.lockc li span{color:var(--ok)}
-.lockc .btn{text-decoration:none;width:100%;padding:15px;font-size:16px}
-.lockc .safe{font-size:12.5px;color:var(--muted);margin-top:12px}
-a.btn{text-decoration:none}
-@media (max-width:860px){.trialpill{bottom:86px;right:12px}}
-@media print{.trialpill,.lock{display:none!important}}
 </style>
 </head>
 <body>
@@ -279,7 +255,7 @@ a.btn{text-decoration:none}
       <div><b id="sbName">Anunas Blessing Church</b><small>Church Management</small></div>
     </div>
     <nav class="nav" id="nav"><button class="on" data-view="dashboard"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg><span>Dashboard</span></button><button class="" data-view="members"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.2a6.5 6.5 0 0 1 3.5 5.8"></path></svg><span>Members</span></button><button class="" data-view="attendance"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16.5" rx="3"></rect><path d="M8 2.5v4M16 2.5v4M3 10h18M8.5 15l2.3 2.3 4.7-4.6"></path></svg><span>Attendance</span></button><button class="" data-view="giving"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11.5S8 9 8 6.3A2.3 2.3 0 0 1 12 5a2.3 2.3 0 0 1 4 1.3C16 9 12 11.5 12 11.5z"></path><path d="M2 15h3l4.5 2.2h4a1.5 1.5 0 0 0 0-3H10M5 19.5l3 1.5h6.5l7-5.5a1.6 1.6 0 0 0-2.2-2.3L15 16.2"></path></svg><span>Giving Records</span></button><button class="" data-view="groups"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"></circle><circle cx="5" cy="15" r="2.5"></circle><circle cx="19" cy="15" r="2.5"></circle><path d="M8.5 20.5a3.5 3.5 0 0 1 7 0M1.5 21a3.5 3.5 0 0 1 4-2.4M22.5 21a3.5 3.5 0 0 0-4-2.4"></path></svg><span>Groups</span></button><button class="" data-view="reports"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"></path><path d="M14 2.5V8h5.5M8.5 17.5v-3M12 17.5v-6M15.5 17.5v-4"></path></svg><span>Reports</span></button><button class="" data-view="settings"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"></path></svg><span>Settings</span></button></nav>
-    <div class="sfoot"><div class="ribbon">Trial version</div><div class="ribbon">Trial version</div>
+    <div class="sfoot">
       <button class="sw" data-act="sound"><span>Sound effects</span><span class="tg on" id="sndTg"></span></button>
       <div class="savest"><span class="dot" id="saveDot"></span><span id="saveTx">All changes saved</span></div>
     </div>
@@ -318,12 +294,6 @@ a.btn{text-decoration:none}
 <input type="file" id="restoreFile" accept=".json,application/json" hidden="">
 
 <script>
-/* ================= TRIAL SETTINGS — palitan mo dito ================= */
-const TRIAL_MINUTES = 120;                               // haba ng trial
-const SELLER_NAME   = 'Buildex';                        // pangalan ng shop mo
-const MESSENGER_URL = 'https://m.me/yourpage';          // link ng FB page / Messenger mo
-const CONTACT_LINE  = 'Message us para sa full version'; // text ng button
-/* =================================================================== */
 /* ========== Helpers ========== */
 const $=s=>document.querySelector(s);
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
@@ -794,7 +764,7 @@ function go(v){if(ui.view===v)return;ui.view=v;sfx('nav');render();scrollTo({top
 
 document.addEventListener('click',e=>{
   const v=e.target.closest('[data-view]');if(v&&!e.target.closest('[data-act]')){go(v.dataset.view);return}
-  const a=e.target.closest('[data-act]');if(locked)return;if(a&&a.dataset.act==='upsell'){sfx('open');upsell();return}if(a&&BLOCKED.includes(a.dataset.act)){sfx('open');upsell(a.textContent.trim()||'Export');return}if(a&&A[a.dataset.act]){if(a.dataset.act==='ovClose'&&e.target!==a)return;if(!['attTog','sound','close','ovClose'].includes(a.dataset.act))sfx('tap');A[a.dataset.act](a,e)}
+  const a=e.target.closest('[data-act]');if(a&&A[a.dataset.act]){if(a.dataset.act==='ovClose'&&e.target!==a)return;if(!['attTog','sound','close','ovClose'].includes(a.dataset.act))sfx('tap');A[a.dataset.act](a,e)}
 });
 document.addEventListener('input',e=>{
   const t=e.target;
@@ -832,63 +802,12 @@ document.addEventListener('pointermove',e=>{
 });
 let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(drawCharts,150)});
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',drawCharts);
-
-
-/* ========== Trial lock ========== */
-const TKEY='cma_trial_start_v1';
-const BLOCKED=['csvMembers','csvGiving','csvAtt','backup','print'];
-let trialStart=0,trialTimer=null,locked=false;
-function getCookie(){const m=document.cookie.match(new RegExp('(?:^|; )'+TKEY+'=(\\d+)'));return m?+m[1]:0}
-function idbGetTrial(){return new Promise(res=>{if(!db)return res(0);try{const r=db.transaction(STORE).objectStore(STORE).get('trial');r.onsuccess=()=>res(+r.result||0);r.onerror=()=>res(0)}catch(e){res(0)}})}
-async function initTrial(){
-  let c=[];try{c.push(+localStorage.getItem(TKEY)||0)}catch(e){}
-  c.push(getCookie());c.push(await idbGetTrial());
-  c=c.filter(x=>x>0);trialStart=c.length?Math.min(...c):Date.now();
-  try{localStorage.setItem(TKEY,trialStart)}catch(e){}
-  try{document.cookie=TKEY+'='+trialStart+';max-age=315360000;path=/'}catch(e){}
-  try{if(db)db.transaction(STORE,'readwrite').objectStore(STORE).put(trialStart,'trial')}catch(e){}
-  const pill=document.createElement('button');pill.className='trialpill';pill.id='tpill';pill.dataset.act='upsell';
-  pill.innerHTML='<span>⏳</span><span><small>Free trial</small><span class="tm" id="tmLeft">--:--</span></span>';
-  document.body.appendChild(pill);
-  const rb=document.createElement('div');rb.className='ribbon';rb.textContent='Trial version';
-  document.querySelector('.sfoot').prepend(rb);
-  tick();trialTimer=setInterval(tick,1000);
-  document.addEventListener('visibilitychange',tick);
-}
-function tick(){
-  const now=Date.now(),left=TRIAL_MINUTES*60000-(now-trialStart);
-  if(now<trialStart-60000||left<=0){lockApp();return}
-  const m=Math.floor(left/60000),sec=Math.floor(left%60000/1000);
-  const el=document.getElementById('tmLeft');if(el)el.textContent=pad(m)+':'+pad(sec);
-  document.getElementById('tpill')?.classList.toggle('warn',left<5*60000);
-  if(m===4&&sec===59)toast('⏳ 5 minutes na lang ang natitira sa trial');
-}
-function lockApp(){
-  if(locked)return;locked=true;clearInterval(trialTimer);closeModal();
-  document.getElementById('tpill')?.remove();
-  const d=document.createElement('div');d.className='lock';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');
-  d.innerHTML=`<div class="lockc"><div class="lk"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#3A2600" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="11" rx="3" fill="rgba(58,38,0,.12)"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5M12 15v2.5"/></svg></div>
-   <h2>Tapos na ang ${TRIAL_MINUTES}-minute trial mo</h2>
-   <p>Nagustuhan mo ba? Kunin na ang full version para tuloy-tuloy ang records ng church ninyo.</p>
-   <ul><li><span>✔</span>Unlimited use, walang time limit</li><li><span>✔</span>Export to Excel (CSV), print reports, at backup</li><li><span>✔</span>Offline, isang file lang, walang monthly fee</li></ul>
-   <a class="btn gold" href="${MESSENGER_URL}" target="_blank" rel="noopener">💬 ${CONTACT_LINE}</a>
-   <div class="safe">${SELLER_NAME} · Hindi nabura ang records na na-encode mo.</div></div>`;
-  document.body.appendChild(d);document.querySelector('.app').setAttribute('inert','');
-  sfx('bell');
-}
-function upsell(name){
-  modal('Full version feature',`<p style="color:var(--muted)">${name?esc(name)+' is':'This is'} available in the full version. Sa trial, pwede mong i-try lahat ng records, attendance, at giving.</p>
-   <p style="margin-top:12px"><a class="btn gold" style="width:100%" href="${MESSENGER_URL}" target="_blank" rel="noopener">💬 ${CONTACT_LINE}</a></p>`,{ok:'OK',onOk:()=>{}});
-}
 /* ========== Boot ========== */
 (async()=>{
   try{db=await openDB();const v=await readDB();state=v||seed();if(!v)persist();else setSave('All changes saved')}
   catch(e){db=null;state=seed();setSave('Not saved — browser storage is off','err')}
   render();
-  await initTrial();
   if(document.fonts)document.fonts.ready.then(drawCharts);
 })();
 </script>
-
-
-<button class="trialpill" id="tpill" data-act="upsell"><span>⏳</span><span><small>Free trial</small><span class="tm" id="tmLeft">19:15</span></span></button><button class="trialpill" id="tpill" data-act="upsell"><span>⏳</span><span><small>Free trial</small><span class="tm" id="tmLeft">--:--</span></span></button></body></html>
+</body></html>
