@@ -399,7 +399,7 @@ function seed(){
       const amt=t==='Tithe'?Math.round((500+r()*4500)/50)*50:t==='Offering'?Math.round((50+r()*450)/10)*10:Math.round((200+r()*2800)/50)*50;
       giving.push({id:uid()+'g'+mo+i,date:isoOf(new Date(base.getFullYear(),base.getMonth(),1+Math.floor(r()*days))),
         memberId:r()<.12?'':members[Math.floor(r()*members.length)].id,type:t,amount:amt,method:METHODS[Math.floor(r()*3)],ref:''});}}
-  return{v:1,settings:{church:'Grace Community Church',pastor:'Ptr. Daniel Cruz',address:'San Fernando, Pampanga',sound:true,nextNo:names.length+1},groups,members,attendance,giving};
+  return{v:1,settings:{church:'Anunas Blessing Church',pastor:'Ptr. Daniel Cruz',address:'San Fernando, Pampanga',sound:true,nextNo:names.length+1},groups,members,attendance,giving};
 }
 function blank(){return{v:1,settings:{church:'Our Church',pastor:'',address:'',sound:state?state.settings.sound:true,nextNo:1},groups:[],members:[],attendance:[],giving:[]}}
 
